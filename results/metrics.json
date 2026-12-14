@@ -1,0 +1,180 @@
+{
+  "generated_at": "2026-12-14T11:12:17+00:00",
+  "dataset": {
+    "name": "MovieLens 100K",
+    "n_ratings": 100000,
+    "n_users": 943,
+    "n_items": 1682,
+    "density": 0.06305
+  },
+  "split": {
+    "protocol": "leave-last-out: newest 20% of each user's ratings by timestamp",
+    "n_train": 80000,
+    "n_test": 20000,
+    "relevance_threshold": 4.0,
+    "k": [
+      10,
+      20
+    ]
+  },
+  "models": {
+    "random": {
+      "users_evaluated": 906,
+      "recall@10": 0.008095066430386152,
+      "recall@10_se": 0.0016186962653682955,
+      "ndcg@10": 0.00849570818718859,
+      "ndcg@10_se": 0.0012836358258081228,
+      "recall@20": 0.012475676913725453,
+      "recall@20_se": 0.001799369414113911,
+      "ndcg@20": 0.00979155398953418,
+      "ndcg@20_se": 0.0012202937543129063,
+      "coverage@10": 0.9958382877526754,
+      "fit_seconds": 0.01,
+      "params": {
+        "seed": 0
+      }
+    },
+    "popularity": {
+      "users_evaluated": 906,
+      "recall@10": 0.07220630840279187,
+      "recall@10_se": 0.0041878014470933785,
+      "ndcg@10": 0.09092653024728233,
+      "ndcg@10_se": 0.004862988646260692,
+      "recall@20": 0.11928141672864545,
+      "recall@20_se": 0.005334307279226466,
+      "ndcg@20": 0.102852602171025,
+      "ndcg@20_se": 0.004627188755894429,
+      "coverage@10": 0.04280618311533888,
+      "fit_seconds": 0.0,
+      "params": {
+        "score": "number of training interactions"
+      }
+    },
+    "item-knn": {
+      "users_evaluated": 906,
+      "recall@10": 0.1317716098498701,
+      "recall@10_se": 0.006058473057873982,
+      "ndcg@10": 0.16061997438847025,
+      "ndcg@10_se": 0.006764237542952742,
+      "recall@20": 0.20434324300548343,
+      "recall@20_se": 0.007502191984829693,
+      "ndcg@20": 0.17682421572359308,
+      "ndcg@20_se": 0.006403441120693227,
+      "coverage@10": 0.13317479191438764,
+      "fit_seconds": 0.14,
+      "params": {
+        "similarity": "cosine on the binary liked matrix",
+        "positive_threshold": 4.0
+      }
+    },
+    "als": {
+      "users_evaluated": 906,
+      "recall@10": 0.14419926156700877,
+      "recall@10_se": 0.006415403773287945,
+      "ndcg@10": 0.17022503648428242,
+      "ndcg@10_se": 0.006548837703397657,
+      "recall@20": 0.2329861732491408,
+      "recall@20_se": 0.008048668473291503,
+      "ndcg@20": 0.19144744799553828,
+      "ndcg@20_se": 0.006184131021367325,
+      "coverage@10": 0.23127229488703924,
+      "fit_seconds": 0.84,
+      "params": {
+        "factors": 16,
+        "reg": 0.2,
+        "alpha": 1.0,
+        "iters": 15,
+        "seed": 0,
+        "positive_threshold": 4.0
+      }
+    }
+  },
+  "recall_by_activity": {
+    "random": {
+      "<=20": {
+        "users": 118,
+        "recall": 0.01864406779661017
+      },
+      "21-50": {
+        "users": 313,
+        "recall": 0.006609338478348063
+      },
+      "51-100": {
+        "users": 190,
+        "recall": 0.00794209445525235
+      },
+      "100+": {
+        "users": 285,
+        "recall": 0.005461085248101625
+      }
+    },
+    "popularity": {
+      "<=20": {
+        "users": 118,
+        "recall": 0.08545197740112995
+      },
+      "21-50": {
+        "users": 313,
+        "recall": 0.07468880959296295
+      },
+      "51-100": {
+        "users": 190,
+        "recall": 0.08006752178171438
+      },
+      "100+": {
+        "users": 285,
+        "recall": 0.05875493171394024
+      }
+    },
+    "item-knn": {
+      "<=20": {
+        "users": 118,
+        "recall": 0.18192090395480223
+      },
+      "21-50": {
+        "users": 313,
+        "recall": 0.15869788713239194
+      },
+      "51-100": {
+        "users": 190,
+        "recall": 0.11579837647488603
+      },
+      "100+": {
+        "users": 285,
+        "recall": 0.09208519878824081
+      }
+    },
+    "als": {
+      "<=20": {
+        "users": 118,
+        "recall": 0.17132768361581918
+      },
+      "21-50": {
+        "users": 313,
+        "recall": 0.17801347569718176
+      },
+      "51-100": {
+        "users": 190,
+        "recall": 0.12286332067829364
+      },
+      "100+": {
+        "users": 285,
+        "recall": 0.1100547911963143
+      }
+    }
+  },
+  "paired_bootstrap_p_values": {
+    "item-knn_vs_popularity": {
+      "recall@10": 0.0,
+      "ndcg@10": 0.0
+    },
+    "als_vs_popularity": {
+      "recall@10": 0.0,
+      "ndcg@10": 0.0
+    },
+    "als_vs_item-knn": {
+      "recall@10": 0.005,
+      "ndcg@10": 0.029
+    }
+  }
+}

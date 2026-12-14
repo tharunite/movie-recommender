@@ -1,0 +1,302 @@
+{
+  "protocol": "validation = newest 10% of each user's training ratings; test split untouched",
+  "selected_by": "ndcg@10",
+  "best": {
+    "factors": 16,
+    "reg": 0.2,
+    "alpha": 1.0,
+    "recall@10": 0.1559,
+    "ndcg@10": 0.1193,
+    "seconds": 0.9
+  },
+  "all": [
+    {
+      "factors": 16,
+      "reg": 0.2,
+      "alpha": 1.0,
+      "recall@10": 0.1559,
+      "ndcg@10": 0.1193,
+      "seconds": 0.9
+    },
+    {
+      "factors": 16,
+      "reg": 0.5,
+      "alpha": 1.0,
+      "recall@10": 0.1561,
+      "ndcg@10": 0.1193,
+      "seconds": 1.0
+    },
+    {
+      "factors": 16,
+      "reg": 0.05,
+      "alpha": 1.0,
+      "recall@10": 0.1549,
+      "ndcg@10": 0.1191,
+      "seconds": 1.0
+    },
+    {
+      "factors": 16,
+      "reg": 0.1,
+      "alpha": 1.0,
+      "recall@10": 0.1549,
+      "ndcg@10": 0.1191,
+      "seconds": 0.9
+    },
+    {
+      "factors": 32,
+      "reg": 0.05,
+      "alpha": 1.0,
+      "recall@10": 0.1562,
+      "ndcg@10": 0.1175,
+      "seconds": 1.3
+    },
+    {
+      "factors": 32,
+      "reg": 0.5,
+      "alpha": 1.0,
+      "recall@10": 0.1557,
+      "ndcg@10": 0.1175,
+      "seconds": 1.3
+    },
+    {
+      "factors": 32,
+      "reg": 0.2,
+      "alpha": 1.0,
+      "recall@10": 0.1557,
+      "ndcg@10": 0.1173,
+      "seconds": 1.3
+    },
+    {
+      "factors": 32,
+      "reg": 0.1,
+      "alpha": 1.0,
+      "recall@10": 0.1556,
+      "ndcg@10": 0.1172,
+      "seconds": 1.3
+    },
+    {
+      "factors": 32,
+      "reg": 0.05,
+      "alpha": 5.0,
+      "recall@10": 0.1614,
+      "ndcg@10": 0.1166,
+      "seconds": 1.3
+    },
+    {
+      "factors": 32,
+      "reg": 0.5,
+      "alpha": 5.0,
+      "recall@10": 0.1594,
+      "ndcg@10": 0.1165,
+      "seconds": 1.3
+    },
+    {
+      "factors": 32,
+      "reg": 0.5,
+      "alpha": 10.0,
+      "recall@10": 0.1552,
+      "ndcg@10": 0.1165,
+      "seconds": 1.3
+    },
+    {
+      "factors": 32,
+      "reg": 0.2,
+      "alpha": 10.0,
+      "recall@10": 0.1553,
+      "ndcg@10": 0.1157,
+      "seconds": 1.3
+    },
+    {
+      "factors": 32,
+      "reg": 0.2,
+      "alpha": 5.0,
+      "recall@10": 0.1587,
+      "ndcg@10": 0.1155,
+      "seconds": 1.3
+    },
+    {
+      "factors": 32,
+      "reg": 0.05,
+      "alpha": 10.0,
+      "recall@10": 0.1557,
+      "ndcg@10": 0.1153,
+      "seconds": 1.3
+    },
+    {
+      "factors": 32,
+      "reg": 0.1,
+      "alpha": 10.0,
+      "recall@10": 0.1548,
+      "ndcg@10": 0.1151,
+      "seconds": 1.3
+    },
+    {
+      "factors": 32,
+      "reg": 0.1,
+      "alpha": 5.0,
+      "recall@10": 0.1581,
+      "ndcg@10": 0.115,
+      "seconds": 1.3
+    },
+    {
+      "factors": 48,
+      "reg": 0.05,
+      "alpha": 5.0,
+      "recall@10": 0.152,
+      "ndcg@10": 0.1139,
+      "seconds": 1.8
+    },
+    {
+      "factors": 48,
+      "reg": 0.1,
+      "alpha": 5.0,
+      "recall@10": 0.1531,
+      "ndcg@10": 0.1139,
+      "seconds": 1.8
+    },
+    {
+      "factors": 48,
+      "reg": 0.2,
+      "alpha": 5.0,
+      "recall@10": 0.1529,
+      "ndcg@10": 0.1127,
+      "seconds": 1.8
+    },
+    {
+      "factors": 48,
+      "reg": 0.5,
+      "alpha": 5.0,
+      "recall@10": 0.1553,
+      "ndcg@10": 0.1122,
+      "seconds": 1.8
+    },
+    {
+      "factors": 16,
+      "reg": 0.5,
+      "alpha": 5.0,
+      "recall@10": 0.1497,
+      "ndcg@10": 0.112,
+      "seconds": 1.0
+    },
+    {
+      "factors": 16,
+      "reg": 0.2,
+      "alpha": 5.0,
+      "recall@10": 0.1494,
+      "ndcg@10": 0.1116,
+      "seconds": 1.0
+    },
+    {
+      "factors": 16,
+      "reg": 0.05,
+      "alpha": 5.0,
+      "recall@10": 0.1489,
+      "ndcg@10": 0.1113,
+      "seconds": 1.0
+    },
+    {
+      "factors": 16,
+      "reg": 0.1,
+      "alpha": 5.0,
+      "recall@10": 0.1489,
+      "ndcg@10": 0.1111,
+      "seconds": 0.9
+    },
+    {
+      "factors": 48,
+      "reg": 0.5,
+      "alpha": 1.0,
+      "recall@10": 0.1511,
+      "ndcg@10": 0.11,
+      "seconds": 1.8
+    },
+    {
+      "factors": 48,
+      "reg": 0.2,
+      "alpha": 1.0,
+      "recall@10": 0.1512,
+      "ndcg@10": 0.1098,
+      "seconds": 1.8
+    },
+    {
+      "factors": 48,
+      "reg": 0.05,
+      "alpha": 1.0,
+      "recall@10": 0.1508,
+      "ndcg@10": 0.1095,
+      "seconds": 1.8
+    },
+    {
+      "factors": 48,
+      "reg": 0.1,
+      "alpha": 1.0,
+      "recall@10": 0.1505,
+      "ndcg@10": 0.1094,
+      "seconds": 1.8
+    },
+    {
+      "factors": 48,
+      "reg": 0.05,
+      "alpha": 10.0,
+      "recall@10": 0.1444,
+      "ndcg@10": 0.1086,
+      "seconds": 1.8
+    },
+    {
+      "factors": 48,
+      "reg": 0.1,
+      "alpha": 10.0,
+      "recall@10": 0.1462,
+      "ndcg@10": 0.1086,
+      "seconds": 1.8
+    },
+    {
+      "factors": 48,
+      "reg": 0.5,
+      "alpha": 10.0,
+      "recall@10": 0.1477,
+      "ndcg@10": 0.1083,
+      "seconds": 1.8
+    },
+    {
+      "factors": 48,
+      "reg": 0.2,
+      "alpha": 10.0,
+      "recall@10": 0.1442,
+      "ndcg@10": 0.1074,
+      "seconds": 1.8
+    },
+    {
+      "factors": 16,
+      "reg": 0.2,
+      "alpha": 10.0,
+      "recall@10": 0.147,
+      "ndcg@10": 0.1064,
+      "seconds": 1.0
+    },
+    {
+      "factors": 16,
+      "reg": 0.1,
+      "alpha": 10.0,
+      "recall@10": 0.1452,
+      "ndcg@10": 0.1062,
+      "seconds": 0.9
+    },
+    {
+      "factors": 16,
+      "reg": 0.5,
+      "alpha": 10.0,
+      "recall@10": 0.1448,
+      "ndcg@10": 0.1061,
+      "seconds": 1.0
+    },
+    {
+      "factors": 16,
+      "reg": 0.05,
+      "alpha": 10.0,
+      "recall@10": 0.1443,
+      "ndcg@10": 0.1055,
+      "seconds": 1.0
+    }
+  ]
+}
